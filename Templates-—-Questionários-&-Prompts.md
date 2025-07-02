@@ -28,6 +28,7 @@
 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
 
+```markdown
 # 🛠️ Questionário Técnico de Refinamento
 
 ## ▸ Front-End
