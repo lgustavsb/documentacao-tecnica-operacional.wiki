@@ -24,11 +24,10 @@
 8. Liste campos ou componentes obrigatórios:
 9. Há prints ou referências? (links ou anexos)
 </details>
+
 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
-markdown
-Copiar
-Editar
+
 # 🛠️ Questionário Técnico de Refinamento
 
 ## ▸ Front-End
@@ -56,11 +55,10 @@ Editar
 ## ▸ Observações Gerais
 Dependências, riscos ou dúvidas adicionais:
 </details>
+
 🔶 3. Prompt Doc Builder
 <details><summary>🤖 Ver modelo</summary>
-markdown
-Copiar
-Editar
+
 # Prompt Doc Builder
 
 Você é um engenheiro de software responsável por gerar um **Documento de Especificação Técnica e Operacional**.
@@ -80,11 +78,10 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 • Referências visuais (PMO-9)  
 • Regras de validação e estilo
 </details>
+
 🔶 4. Prompt Backlog Builder
 <details><summary>🤖 Ver modelo</summary>
-markdown
-Copiar
-Editar
+
 # Prompt Backlog Builder
 
 Gere **stories INVEST** e **tasks ≤ 4 h** para a feature <Nome> do produto <Produto>, considerando:
