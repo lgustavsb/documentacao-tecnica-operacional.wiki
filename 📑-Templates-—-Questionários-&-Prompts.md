@@ -2,9 +2,9 @@
 > Edite apenas aqui; nas páginas de feature basta linkar para as seções correspondentes.
 
 ---
-## 🔶 1. Questionário PMO
+## ❓ 1. Questionário PMO
 <details>
-<summary>📝 Ver modelo</summary>
+<summary>Ver modelo</summary>
 
 ```markdown
 # ✅ Questionário PMO
@@ -24,9 +24,9 @@
 ``` 
 </details>
 
-## 🔶 2. Questionários Técnicos de Refinamento
+## ❓ 2. Questionários Técnicos de Refinamento
 <details>
-<summary>📝 Ver modelo</summary>
+<summary> Ver modelo</summary>
 
 ```markdown
 # 🛠️ Questionário Técnico de Refinamento
@@ -58,9 +58,9 @@ Dependências, riscos ou dúvidas adicionais:
 ```
 </details>
 
-## 🔶 3. Prompt Doc Builder
+## 🤖 3. Prompt Doc Builder
 <details>
-<summary>🤖 Ver modelo</summary>
+<summary> Ver modelo</summary>
 
 ```markdown
 # Prompt Doc Builder
@@ -84,9 +84,9 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 ```
 </details>
 
-## 🔶 4. Prompt Backlog Builder
+## 🤖 4. Prompt Backlog Builder
 <details>
-<summary>🤖 Ver modelo</summary>
+<summary> Ver modelo</summary>
 
 ```markdown
 # Prompt Backlog Builder
