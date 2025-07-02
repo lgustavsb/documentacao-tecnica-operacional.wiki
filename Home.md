@@ -14,6 +14,5 @@ Bem-vindo à base de conhecimento que reúne **checklists, prompts e especifica�
    - ✅ Checklist Técnico  
    - 🤖 Prompt Doc Builder  
    - 🤖 Prompt Backlog Builder  
-3. Edite as páginas diretamente ou abra um Pull Request se preferir versionar em `/docs`.
 
 > *Este processo garante agilidade, organização e rastreabilidade em cada entrega.*
