@@ -24,6 +24,7 @@
 8. Liste campos ou componentes obrigatórios:
 9. Há prints ou referências? (links ou anexos)
 </details>
+```
 
 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
@@ -56,6 +57,7 @@
 ## ▸ Observações Gerais
 Dependências, riscos ou dúvidas adicionais:
 </details>
+```
 
 🔶 3. Prompt Doc Builder
 <details><summary>🤖 Ver modelo</summary>
@@ -92,4 +94,4 @@ Gere **stories INVEST** e **tasks ≤ 4 h** para a feature <Nome> do produto <Pr
 - Stack: FE (Angular 19), BE (.NET 6 + Dapper), DB SQL Server
 - Dependências listadas nas Observações Gerais
 - Equipe disponível e capacidade de sprint
-</details> ```
+</details> 
