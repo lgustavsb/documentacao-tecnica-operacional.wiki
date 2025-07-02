@@ -2,12 +2,12 @@
 > Edite apenas aqui; nas páginas de feature basta linkar para as seções correspondentes.
 
 ---
-## ❓ 1. Questionário PMO
+## ℹ️ 1. Questionário PMO
 <details>
 <summary>Ver modelo</summary>
 
 ```markdown
-# ✅ Questionário PMO
+# Questionário PMO
 
 ## ▸ Funcional
 1. Descreva a funcionalidade em uma frase:
@@ -24,12 +24,12 @@
 ``` 
 </details>
 
-## ❓ 2. Questionários Técnicos de Refinamento
+## ℹ️ 2. Questionários Técnicos de Refinamento
 <details>
 <summary> Ver modelo</summary>
 
 ```markdown
-# 🛠️ Questionário Técnico de Refinamento
+# Questionário Técnico de Refinamento
 
 ## ▸ Front-End
 1. Arquitetura/estado global necessário?
