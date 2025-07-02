@@ -27,7 +27,8 @@
 </details>
 
 ## 🔶 2. Questionário Técnico de Refinamento
-<details><summary>🛠️ Ver modelo</summary>
+<details>
+<summary>📝 Ver modelo</summary>
 
 ```markdown
 # 🛠️ Questionário Técnico de Refinamento
@@ -56,12 +57,14 @@
 
 ## ▸ Observações Gerais
 Dependências, riscos ou dúvidas adicionais:
-</details>```
-
+```
+</details>
 
 ## 🔶 3. Prompt Doc Builder
-<details><summary>🤖 Ver modelo</summary>
+<details>
+<summary>🤖 Ver modelo</summary>
 
+```markdown
 # Prompt Doc Builder
 
 Você é um engenheiro de software responsável por gerar um **Documento de Especificação Técnica e Operacional**.
@@ -80,11 +83,14 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 • Lista de campos/componentes (PMO-8)  
 • Referências visuais (PMO-9)  
 • Regras de validação e estilo
+```
 </details>
 
 🔶 4. Prompt Backlog Builder
-<details><summary>🤖 Ver modelo</summary>
+<details>
+<summary>🤖 Ver modelo</summary>
 
+```markdown
 # Prompt Backlog Builder
 
 Gere **stories INVEST** e **tasks ≤ 4 h** para a feature <Nome> do produto <Produto>, considerando:
@@ -94,4 +100,5 @@ Gere **stories INVEST** e **tasks ≤ 4 h** para a feature <Nome> do produto <Pr
 - Stack: FE (Angular 19), BE (.NET 6 + Dapper), DB SQL Server
 - Dependências listadas nas Observações Gerais
 - Equipe disponível e capacidade de sprint
+```
 </details> 
