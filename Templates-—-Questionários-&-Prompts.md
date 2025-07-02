@@ -26,7 +26,7 @@
 </details>
 ```
 
-🔶 2. Questionário Técnico de Refinamento
+## 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
 
 ```markdown
