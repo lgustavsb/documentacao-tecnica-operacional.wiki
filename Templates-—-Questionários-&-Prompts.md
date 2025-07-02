@@ -4,8 +4,8 @@
 > Edite apenas aqui; nas páginas de feature basta linkar para as seções correspondentes.
 
 ---
-<details>
 ## 🔶 1. Questionário PMO
+<details>
 <summary>📝 Ver modelo</summary>
 
 ```markdown
@@ -23,7 +23,8 @@
 7. Precisa de **novo layout**? (sim/não)
 8. Liste campos ou componentes obrigatórios:
 9. Há prints ou referências? (links ou anexos)
-``` </details>
+``` 
+</details>
 
 ## 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
