@@ -8,8 +8,8 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 ## 🌐 Navegação rápida
 
 | Produto | Owner (Delivery) | PMO (Documento) |
-|---------|----------|------------------|-----------------|
-| **[Supervirtual](Supervirtual)** | Andrez Rodrigues | Leandro Gujev |
+|---------|------------------|-----------------|
+| **[Supervirtual](Supervirtual)** | Andrez Rodrigues | Leandro |
 | **[Produto B](Produto_B)** | <responsável> | <PMO> |
 | **[Produto C](Produto_C)** | … | … |
 
