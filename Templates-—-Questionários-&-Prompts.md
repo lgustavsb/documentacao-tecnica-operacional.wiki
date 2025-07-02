@@ -4,9 +4,9 @@
 > Edite apenas aqui; nas páginas de feature basta linkar para as seções correspondentes.
 
 ---
-
+<details>
 ## 🔶 1. Questionário PMO
-<details><summary>📝 Ver modelo</summary>
+<summary>📝 Ver modelo</summary>
 
 ```markdown
 # ✅ Questionário PMO
