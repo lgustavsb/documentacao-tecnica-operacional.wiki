@@ -6,7 +6,7 @@
 ---
 
 ## 🔶 1. Questionário PMO
-<summary>📝 Ver modelo</summary>
+<details><summary>📝 Ver modelo</summary>
 
 ```markdown
 # ✅ Questionário PMO
@@ -23,7 +23,7 @@
 7. Precisa de **novo layout**? (sim/não)
 8. Liste campos ou componentes obrigatórios:
 9. Há prints ou referências? (links ou anexos)
-``` 
+``` </details>
 
 ## 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
