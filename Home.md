@@ -8,6 +8,7 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 ## 🌐 Navegação rápida
 | Produto | Owner (Delivery) | PMO (Documento) |
 |---------|------------------|-----------------|
+| **[FaceSign](FaceSign)** | Andrez Rodrigues | Leandro |
 | **[Supervirtual](Supervirtual)** | Andrez Rodrigues | Leandro |
 | **[CeasaDigital](CeasaDigital)** | Andrez Rodrigues | Leandro |
 
