@@ -24,7 +24,7 @@
 ``` 
 </details>
 
-## 🔶 2. Questionário Técnico de Refinamento
+## 🔶 2. Questionários Técnicos de Refinamento
 <details>
 <summary>📝 Ver modelo</summary>
 
