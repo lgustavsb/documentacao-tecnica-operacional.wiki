@@ -35,8 +35,7 @@ flowchart LR
     C --> D["Questionário Técnico (FE • BE • QA • Infra)"]
     D --> E[Prompts Story & Task Builder]
     E --> F[Stories & Tasks]
-´´´
----
+
 
 > *O acompanhamento de status (To Do, In Progress, Done) continua no Azure DevOps.  
 > Aqui focamos apenas na documentação.*  
