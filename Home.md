@@ -1,29 +1,33 @@
 # 📄 Documentação de Especificação Técnica e Operacional
 
-Esta Wiki centraliza **checklists, prompts e documentos técnicos** de todos os produtos da empresa.  
-É privada; apenas PMOs e colaboradores internos têm acesso.
+Esta Wiki guarda os artefatos de **todas as features**, mas a navegação principal exibe **apenas os produtos**.  
+Cada produto possui a sua própria página, onde as features ficam listadas.
 
 ---
 
 ## 🌐 Navegação rápida
-| Produto | Features | Owner (Delivery) | PMO (Documento) |
+| Produto | Owner (Delivery) | PMO (Documento) |
 |---------|----------|------------------|-----------------|
-| **[Supervirtual](Supervirtual)** | • [Refatoração Supervirtual](Supervirtual/Refatoracao_Supervirtual) | **Andrez Rodrigues** | **Leandro Gujev** |
-
+| **[Supervirtual](Supervirtual)** | Andrez Rodrigues | Leandro Gujev |
+| **[Produto B](Produto_B)** | <responsável> | <PMO> |
+| **[Produto C](Produto_C)** | … | … |
 
 > • Clique no **produto** para ver a lista completa de features.  
 > • Clique na **feature** para abrir seus artefatos (Documento Técnico, checklists e prompts).
 
 ---
 
-## 🧩 Templates (modelos únicos)
+## 📑 Modelos (Questionários & Prompts)
 
 | Tipo | Link |
 |------|------|
-| ✅ Checklist PMO | [TEMPLATE – Checklist PMO](TEMPLATE-Checklist-PMO) |
-| 🛠️ Checklist Técnico | [TEMPLATE – Checklist Técnico](TEMPLATE-Checklist-Técnico) |
-| 🤖 Prompt Doc Builder | [TEMPLATE – Prompt Doc Builder](TEMPLATE-Prompt-Doc-Builder) |
-| 🤖 Prompt Backlog Builder | [TEMPLATE – Prompt Backlog Builder](TEMPLATE-Prompt-Backlog-Builder) |
+| Questionário PMO | [Templates — Questionários & Prompts](Templates-—-Questionários-&-Prompts#questionário-pmo) |
+| Questionário Front-End | …#questionário-front-end |
+| Questionário Back-End | …#questionário-back-end |
+| Questionário QA | …#questionário-qa |
+| Questionário Infra / DevOps | …#questionário-infra--devops |
+| Prompt Doc Builder (gera Documento Técnico) | …#prompt-doc-builder |
+| Prompts Story & Task Builder (FE, BE, QA, Infra) | …#prompts-story--task-builder |
 
 ---
 
@@ -31,8 +35,11 @@ Esta Wiki centraliza **checklists, prompts e documentos técnicos** de todos os 
 
 ```mermaid
 flowchart LR
-    A[Checklist PMO] --> B[Prompt Doc Builder]
+    A[Questionário PMO] --> B[Prompt Doc Builder]
     B --> C[Documento Técnico]
-    C --> D["Checklist Técnico (FE • BE • QA • Infra)"]
-    D --> E[Prompt Backlog Builder]
+    C --> D["Questionário Técnico (FE • BE • QA • Infra)"]
+    D --> E[Prompts Story & Task Builder]
     E --> F[Stories & Tasks]
+
+> *O acompanhamento de status (To Do, In Progress, Done) continua no Azure DevOps.  
+> Aqui focamos apenas na documentação.*  
