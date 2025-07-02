@@ -11,7 +11,6 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 |---------|------------------|-----------------|
 | **[Supervirtual](Supervirtual)** | Andrez Rodrigues | Leandro |
 | **[Produto B](Produto_B)** | <responsável> | <PMO> |
-| **[Produto C](Produto_C)** | … | … |
 
 ---
 
