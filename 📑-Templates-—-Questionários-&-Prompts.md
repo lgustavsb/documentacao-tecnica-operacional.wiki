@@ -1,5 +1,3 @@
-# 📑 Templates — Questionários & Prompts
-
 > **Modelos únicos** usados em todas as features.  
 > Edite apenas aqui; nas páginas de feature basta linkar para as seções correspondentes.
 
