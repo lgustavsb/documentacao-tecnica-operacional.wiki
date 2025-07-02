@@ -1,9 +1,8 @@
-# Documentação de Especificação Técnica e Operacional
+# 📚 Wiki: Documentação de Especificação Técnica e Operacional
 
-Este repositório centraliza a documentação técnica e operacional de todos os produtos da empresa.
+Esta Wiki organiza a documentação técnica e operacional por produto e feature, com checklists e prompts.
 
-## Estrutura da Wiki
-
+## 🌐 Navegação
 - 📁 Produtos
   - 📌 Nome do Produto
     - 🔹 Nome da Feature
@@ -13,17 +12,12 @@ Este repositório centraliza a documentação técnica e operacional de todos os
       - 🤖 Prompt Doc Builder
       - 🤖 Prompt Backlog Builder
 
-## Como navegar
-
-1. Acesse a aba Wiki deste repositório.
-2. Escolha o produto e em seguida a feature desejada.
-3. Consulte os documentos e histórico de revisões.
-
-## Como contribuir
-
-1. Crie uma nova página na Wiki seguindo a estrutura.
-2. Use os templates disponíveis no repositório.
-3. Para alterações em documentos já existentes, edite via Wiki ou faça Pull Request se estiver em /docs.
+> Acesse a feature desejada e consulte:
+- Documento Técnico
+- Checklist PMO
+- Checklist Técnico
+- Prompt Doc Builder
+- Prompt Backlog Builder
 
 ---
 Este processo garante agilidade, organização e rastreabilidade em cada entrega.
