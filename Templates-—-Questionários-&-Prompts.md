@@ -23,8 +23,7 @@
 7. Precisa de **novo layout**? (sim/não)
 8. Liste campos ou componentes obrigatórios:
 9. Há prints ou referências? (links ou anexos)
-</details>
-```
+</details>``` 
 
 ## 🔶 2. Questionário Técnico de Refinamento
 <details><summary>🛠️ Ver modelo</summary>
@@ -56,10 +55,10 @@
 
 ## ▸ Observações Gerais
 Dependências, riscos ou dúvidas adicionais:
-</details>
-```
+</details>```
 
-🔶 3. Prompt Doc Builder
+
+## 🔶 3. Prompt Doc Builder
 <details><summary>🤖 Ver modelo</summary>
 
 # Prompt Doc Builder
