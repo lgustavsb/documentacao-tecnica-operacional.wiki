@@ -9,7 +9,7 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 | Produto | Owner (Delivery) | PMO (Documento) |
 |---------|------------------|-----------------|
 | **[Supervirtual](Supervirtual)** | Andrez Rodrigues | Leandro |
-| **[Produto B](Produto_B)** | <responsável> | <PMO> |
+| **[Ceasa Digital](Ceasa Digital)** | Andrez Rodrigues | Leandro |
 
 ---
 
