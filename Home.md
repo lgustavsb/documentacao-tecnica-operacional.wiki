@@ -22,12 +22,12 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 ## 📑 Templates (Questionários & Prompts)
 | Tipo | Link |
 |------|------|
-| Questionário PMO | [Templates — Questionários & Prompts](Templates-—-Questionários-&-Prompts#questionário-pmo) |
-| Questionário Front-End | …#questionário-front-end |
-| Questionário Back-End | …#questionário-back-end |
-| Questionário QA | …#questionário-qa |
-| Questionário Infra / DevOps | …#questionário-infra--devops |
-| Prompt Doc Builder (gera Documento Técnico) | …#prompt-doc-builder |
-| Prompts Story & Task Builder (FE, BE, QA, Infra) | …#prompts-story--task-builder |
+| Questionário PMO | [Questionário PMO](Templates#questionario-pmo) |
+| Questionário Front-End | [Questionário Front-End](Templates#questionario-frontend) |
+| Questionário Back-End | [Questionário Back-End](Templates#questionario-backend) |
+| Questionário QA | [Questionário QA](Templates#questionario-qa) |
+| Questionário Infra / DevOps | [Questionário Infra / DevOps](Templates#questionario-infra) |
+| Prompt Doc Builder | [Prompt Doc Builder](Templates#prompt-doc-builder) |
+| Prompts Story & Task Builder | [Prompts Story & Task Builder](Templates#4-prompts-story--task-builder) |
 
 ---
