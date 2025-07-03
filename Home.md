@@ -5,6 +5,10 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 
 ---
 
+| Guia de Processo | [Proposta – Documento Técnico & Operacional](Proposta-Documento-Operacional) |
+
+---
+
 ## 🌐 Navegação rápida
 | Produto | Owner (Delivery) | PMO (Documento) |
 |---------|------------------|-----------------|
