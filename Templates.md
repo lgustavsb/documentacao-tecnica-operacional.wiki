@@ -1,8 +1,13 @@
-> **Modelos únicos** usados em todas as features.  
-> Edite apenas aqui; nas páginas de feature basta linkar para as seções correspondentes.
+# 📑 TEMPLATES — Questionários & Prompts
+
+> **Regra de ouro:** mantenha estes modelos aqui;  
+> nas páginas de cada feature basta criar um link para a seção correspondente.  
+> Exemplo de link:  
+> `Veja o [Questionário Front-End](../Templates#questionário-front-end).`
 
 ---
-## ℹ️ 1. Questionário PMO
+
+## 1. Questionário PMO
 <details>
 <summary>Ver modelo</summary>
 
@@ -24,43 +29,51 @@
 ``` 
 </details>
 
-## ℹ️ 2. Questionários Técnicos de Refinamento
+## 2. Questionários Técnicos
+
+# 2.1 Questionário Front-End <a id="questionário-front-end"></a>
+
 <details>
-<summary> Ver modelo</summary>
+<summary 🎨 Ver modelo</summary>
 
 ```markdown
-# Questionário Técnico de Refinamento
+# 🎨 Questionário Front-End
 
-## ▸ Front-End
-1. Arquitetura/estado global necessário?
+1. Arquitetura / estado global necessário?
 2. Componentes reutilizáveis?
-3. Impacto em performance (lazy-load, code-split)?
-4. Acessibilidade ou i18n afetados?
-
-## ▸ Back-End
-1. Endpoints novos? Quais?
-2. Contrato OpenAPI com mock publicado? URL:
-3. Requisitos de segurança (auth/z):
-4. Estimativa de carga/latência:
-
-## ▸ QA
-1. Cenários críticos identificados?
-2. Cobertura mínima unit/E2E prevista?
-3. Ferramentas de mock/stub necessárias?
-
-## ▸ Infra / DevOps
-1. Feature flag necessária?
-2. Logs, métricas, tracing configurados?
-3. Política de rollback (blue/green, canary)?
-
-## ▸ Observações Gerais
-Dependências, riscos ou dúvidas adicionais:
+3. Estratégias de performance (lazy-load, code-split)?
+4. Acessibilidade (WCAG 2.2) ou i18n afetados?
+5. Dependência de design tokens / Design System?
 ```
 </details>
 
-## 🤖 3. Prompt Doc Builder
+# 🛠 Questionário Back-End
+
+1. Endpoints novos? Liste-os.
+2. Contrato OpenAPI + mock publicado? URL:
+3. Requisitos de autenticação/autorização:
+4. Expectativa de throughput / latência:
+5. Migrações de banco ou versionamento?
+
+# 🔍 Questionário QA
+
+1. Cenários de teste críticos?
+2. Cobertura mínima (unit, integration, E2E)?
+3. Ferramentas de mock/stub necessárias?
+4. Critérios de regressão impactados?
+
+# ⚙️ Questionário Infra / DevOps
+
+1. Feature flag ou toggle necessário?
+2. Observabilidade (logs, métricas, tracing) configurada?
+3. Estratégia de rollback (blue/green, canary)?
+4. Pipeline CI/CD impactado?
+```
+</details>
+
+## 3. Prompt Doc Builder
 <details>
-<summary> Ver modelo</summary>
+<summary>🤖 Ver modelo</summary>
 
 ```markdown
 # Prompt Doc Builder
@@ -81,8 +94,7 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 • Lista de campos/componentes (PMO-8)  
 • Referências visuais (PMO-9)  
 • Regras de validação e estilo
-```
-</details>
+
 
 ## 🤖 4. Prompt Backlog Builder
 <details>
