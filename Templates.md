@@ -1,7 +1,5 @@
 # 📑 TEMPLATES — Questionários & Prompts
 
----
-
 <a id="pmo"></a>
 ## 1. Questionário PMO 
 <details>
