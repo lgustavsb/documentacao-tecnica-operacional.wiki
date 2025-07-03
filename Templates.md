@@ -31,7 +31,7 @@
 
 ## 2. Questionários Técnicos
 
-# 2.1 Questionário Front-End <a id="questionário-front-end"></a>
+2.1 Questionário Front-End <a id="questionário-front-end"></a>
 <details>
 <summary 🎨 Ver modelo</summary>
 
