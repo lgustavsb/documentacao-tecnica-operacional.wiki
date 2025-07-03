@@ -19,7 +19,7 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 
 ---
 
-## 📑 Modelos (Questionários & Prompts)
+## 📑 Templates (Questionários & Prompts)
 | Tipo | Link |
 |------|------|
 | Questionário PMO | [Templates — Questionários & Prompts](Templates-—-Questionários-&-Prompts#questionário-pmo) |
