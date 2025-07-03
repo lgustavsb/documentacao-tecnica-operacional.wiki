@@ -32,7 +32,7 @@
 
 ## 2. Questionários Técnicos
 
-<a id="questionário-frontend"></a>
+<a id="frontend"></a>
 ### 2.1 Questionário Front-End
 <details>
 <summary> 🎨 Ver modelo</summary>
@@ -48,7 +48,7 @@
 ```
 </details>
 
-<a id="questionário-backend"></a>
+<a id="backend"></a>
 ### 2.2 Questionário Back-End 
 <details>
 <summary> 🛠 Ver modelo</summary>
@@ -64,7 +64,7 @@
 ```
 </details>
 
-<a id="questionário-qa"></a>
+<a id="qa"></a>
 ### 2.3 Questionário QA 
 <details>
 <summary> 🔍 Ver modelo</summary>
@@ -79,7 +79,7 @@
 ```
 </details>
 
-<a id="questionario-infra"></a>
+<a id="infra-devops"></a>
 ### 2.4 Questionário Infra / DevOps 
 <details>
 <summary> ⚙️ Ver modelo</summary>
