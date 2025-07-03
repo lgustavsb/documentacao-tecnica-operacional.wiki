@@ -7,7 +7,7 @@
 
 ---
 
-<a id="questionario-pmo"></a>
+<a id="pmo"></a>
 ## 1. Questionário PMO 
 <details>
 <summary>📝 Ver modelo</summary>
