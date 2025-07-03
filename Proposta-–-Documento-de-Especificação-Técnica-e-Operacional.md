@@ -1,6 +1,6 @@
 ## 1. Visão Geral
 
-Esta proposta define um **modelo leve e colaborativo** de documentação técnica e operacional, adequado ao ritmo de uma startup. O fluxo privilegia rapidez, clareza e independência entre áreas, mantendo o documento em **GitHub Wikis** como fonte única da verdade.
+Esta proposta define um **modelo leve e colaborativo** de documentação técnica e operacional, adequado para nosso ritmo de startup. O fluxo privilegia rapidez, clareza e independência entre áreas, mantendo o documento em **GitHub Wikis** como fonte única.
 
 ## 2. Objetivo Geral
 
@@ -25,13 +25,13 @@ Esta proposta define um **modelo leve e colaborativo** de documentação técnic
 
 ```mermaid
 flowchart TD
-    A[Kick-off com Cliente] --> B[Checklist PMO]
+    A[Kick-off com Cliente] --> B[Questionário PMO]
     B --> C[Prompt “Doc Builder”]
     C --> D["Geração de Layouts (opcional)"]
     D --> E[Documento Técnico V0 no Wiki]
-    E --> F["Validação Colaborativa (Squad)"]
-    F --> G[Checklist Técnico dos Devs]
-    G --> H[Prompt “Backlog Builder”]
+    E --> F["Apresentação para Validação Colaborativa (Squad)"]
+    F --> G[Questionários Técnicos dos Devs]
+    G --> H[Prompt “Storys & Tasks Builder”]
     H --> I[Storys & Tasks Estimadas] 
     I --> J["Publicação na pasta da Feature (GitHub Wiki)"]
 ```
@@ -42,28 +42,28 @@ flowchart TD
 
 - Captura de necessidades (call, reunião ou texto). Se possível, transcrição automática.
 
-### 5.2 Checklist PMO → Prompt “Doc Builder”
+### Questionário PMO → Prompt “Doc Builder”
 
-- PMO preenche checklist padrão (funcionais, não‑funcionais, premissas, restrições, interface).
+- PMO preenche um questionário (funcionais, não‑funcionais, premissas, restrições, interface).
 - O checklist alimenta o **prompt Doc Builder**, que gera o **Documento Técnico V0** já estruturado.
 
 ### 5.3 Geração e Anexação de Layouts (Opcional)
 
-- Se houver mudanças de UI, usar **V0.dev** ou outra IA, anexar PNG/SVG ao Wiki.
+- Se houver mudanças de UI, usar **V0.dev** ou outra IA, anexar PNG/JPG/SVG ao Wiki.
 
-### 5.4 Validação Colaborativa (Squad)
+### 5.4 Apresentação para Validação Colaborativa (Squad)
 
-- Leitura crítica do V0 pelo time inteiro.
+- Apresentação com Leitura crítica do V0 pelo time inteiro.
 - Atualizações, inclusão de riscos e pontos cegos.
 
-### 5.5 Checklist Técnico dos Devs
+### 5.5 Questionário Técnico dos Devs
 
 - Cada domínio preenche seu checklist (BE, FE, QA, Infra, UX).
 - Exemplo de itens: contrato API definido? mocks gerados? impactos em performance? LGPD? acessibilidade?
 
-### 5.6 Prompt “Backlog Builder”
+### 5.6 Prompt “Storys & Tasks Builder”
 
-- Entradas: Doc V0 validado + checklists dos devs.
+- Entradas: Doc V0 validado + questionário dos devs.
 - Saída: *Stories* INVEST e *Tasks* ≤ 4 h, já estimadas.
 
 ### 5.7 Publicação Final
@@ -79,5 +79,17 @@ flowchart TD
 - **Clareza:** documento e backlog versionados no GitHub Wiki.
 - **Independência:** FE/BE trabalham em paralelo com mocks/contratos claros.
 - **Escalabilidade:** prompts e checklists podem ser refinados sem alterar o fluxo.
+
+---
+
+### ℹ️ Nota sobre o padrão **INVEST**
+
+> **INVEST** é um acrônimo usado para avaliar a qualidade de uma *user story*:
+> - **I**ndependente — pode ser desenvolvida sem depender de outras stories.  
+> - **N**egociável — detalhes podem ser discutidos e ajustados com o time.  
+> - **V**aliosa — entrega valor claro ao usuário ou ao negócio.  
+> - **E**stimável — escopo suficientemente claro para receber uma estimativa.  
+> - **S**ucinta (*Small*) — pequena o bastante para caber em uma iteração curta.  
+> - **T**estável — possui critérios de aceite mensuráveis.
 
 ---
