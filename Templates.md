@@ -117,8 +117,6 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 
 ## 4. Prompts Story & Task Builder
 
-Cada domínio gera seu backlog usando as respostas do respectivo questionário técnico.
-
 4.1 Front-End
 <details>
 <summary> 🚀 Ver modelo</summary>
