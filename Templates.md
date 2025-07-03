@@ -114,19 +114,58 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 • Regras de validação e estilo
 
 
-## 🤖 4. Prompt Backlog Builder
+## 🤖 4. Prompts Story & Task Builder
+
+Cada domínio gera seu backlog usando as respostas do respectivo questionário técnico.
+
+4.1 Front-End
 <details>
-<summary> Ver modelo</summary>
+<summary> 🚀 Ver modelo</summary>
 
 ```markdown
-# Prompt Backlog Builder
-
-Gere **stories INVEST** e **tasks ≤ 4 h** para a feature <Nome> do produto <Produto>, considerando:
+Gere stories INVEST e tasks de até 4 h para o **Front-End** da feature <Nome> do produto <Produto>, usando:
 
 - Documento Técnico aprovado (link interno)
-- Respostas do Questionário Técnico (todas as seções)
-- Stack: FE (Angular 19), BE (.NET 6 + Dapper), DB SQL Server
-- Dependências listadas nas Observações Gerais
-- Equipe disponível e capacidade de sprint
+- Respostas do Questionário Front-End
+- Stack: Angular 19
 ```
-</details> 
+</details>
+
+4.2 Back-End
+<details>
+<summary> 🚀 Ver modelo</summary>
+
+```markdown
+Gere stories INVEST e tasks de até 4 h para o **Back-End** (.NET 6 + Dapper) da feature <Nome>, usando:
+
+- Documento Técnico
+- Respostas do Questionário Back-End
+```
+</details>
+
+4.3 QA
+<details>
+<summary> 🚀 Ver modelo</summary>
+
+```markdown
+Gere plano de testes (stories QA) e tasks ≤ 4 h, considerando:
+
+- Documento Técnico
+- Respostas do Questionário QA
+- Critérios de aceite já definidos
+
+```
+</details>
+
+4.4 Infra / DevOps
+<details>
+<summary> 🚀 Ver modelo</summary>
+
+```markdown
+Gere stories INVEST e tasks ≤ 4 h para **Infra / DevOps**, usando:
+
+- Documento Técnico
+- Respostas do Questionário Infra / DevOps
+- Estrutura de pipeline e deploy atual
+```
+</details>
