@@ -112,7 +112,8 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 • Lista de campos/componentes (PMO-8)  
 • Referências visuais (PMO-9)  
 • Regras de validação e estilo
-
+```
+</details>
 
 ## 🤖 4. Prompts Story & Task Builder
 
