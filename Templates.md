@@ -1,10 +1,5 @@
 # 📑 TEMPLATES — Questionários & Prompts
 
-> **Regra de ouro:** mantenha estes modelos aqui;  
-> nas páginas de cada feature basta criar um link para a seção correspondente.  
-> Exemplo de link:  
-> `Veja o [Questionário Front-End](../Templates#questionário-front-end).`
-
 ---
 
 <a id="pmo"></a>
@@ -13,7 +8,6 @@
 <summary>📝 Ver modelo</summary>
 
 ```markdown
-# 📝 Questionário PMO
 
 1. Identificação Geral
    1. Nome da funcionalidade (frase curta)
