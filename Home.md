@@ -31,13 +31,3 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 | Prompts Story & Task Builder (FE, BE, QA, Infra) | …#prompts-story--task-builder |
 
 ---
-
-## 📋 Fluxo resumido por feature
-
-```mermaid
-flowchart LR
-    A[Questionário PMO] --> B[Prompt Doc Builder]
-    B --> C[Documento Técnico]
-    C --> D["Questionário Técnico (FE • BE • QA • Infra)"]
-    D --> E[Prompts Story & Task Builder]
-    E --> F[Stories & Tasks]
