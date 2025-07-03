@@ -9,10 +9,10 @@
 
 ## 1. Questionário PMO
 <details>
-<summary>Ver modelo</summary>
+<summary>📝 Ver modelo</summary>
 
 ```markdown
-# Questionário PMO
+# 📝 Questionário PMO
 
 ## ▸ Funcional
 1. Descreva a funcionalidade em uma frase:
@@ -32,7 +32,6 @@
 ## 2. Questionários Técnicos
 
 # 2.1 Questionário Front-End <a id="questionário-front-end"></a>
-
 <details>
 <summary 🎨 Ver modelo</summary>
 
