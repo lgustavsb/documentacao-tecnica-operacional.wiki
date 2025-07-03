@@ -115,7 +115,7 @@ Se **sim**, gere um bloco adicional “Prompt IA de Layout” com:
 ```
 </details>
 
-## 🤖 4. Prompts Story & Task Builder
+## 4. Prompts Story & Task Builder
 
 Cada domínio gera seu backlog usando as respostas do respectivo questionário técnico.
 
