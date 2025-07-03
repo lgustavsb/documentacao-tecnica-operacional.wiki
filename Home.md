@@ -22,7 +22,7 @@ Cada produto possui a sua própria página, onde as features ficam listadas.
 ## 📑 Templates (Questionários & Prompts)
 | Tipo | Link |
 |------|------|
-| Questionário PMO | [Questionário PMO](Templates#questionario-pmo) |
+| Questionário PMO | [Questionário PMO](Templates#pmo) |
 | Questionário Front-End | [Questionário Front-End](Templates#frontend) |
 | Questionário Back-End | [Questionário Back-End](Templates#backend) |
 | Questionário QA | [Questionário QA](Templates#qa) |
