@@ -67,8 +67,6 @@
 2. Observabilidade (logs, métricas, tracing) configurada?
 3. Estratégia de rollback (blue/green, canary)?
 4. Pipeline CI/CD impactado?
-```
-</details>
 
 ## 3. Prompt Doc Builder
 <details>
