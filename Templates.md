@@ -15,18 +15,66 @@
 ```markdown
 # 📝 Questionário PMO
 
-## ▸ Funcional
-1. Descreva a funcionalidade em uma frase:
-2. Qual dor de negócio resolve?
-3. Quais métricas/KPIs são afetados?
-4. Premissas e restrições conhecidas:
-5. Riscos iniciais identificados:
+1. Identificação Geral
+   1. Nome da funcionalidade (frase curta)
+   2. Objetivo de negócio / problema resolvido
+   3. Principais métricas ou KPIs impactados (ex.: NPS, taxa de adoção, conversão) 
+   4. Versão planejada (ex.: v1.0)
 
-## ▸ Interface / Layout
-6. A funcionalidade impacta tela existente? (sim/não)
-7. Precisa de **novo layout**? (sim/não)
-8. Liste campos ou componentes obrigatórios:
-9. Há prints ou referências? (links ou anexos)
+2. Premissas & Restrições
+   5. Premissas obrigatórias para o sucesso (ex.: tornar variedade campo obrigatório) 
+   6. Restrições técnicas ou de negócio conhecidas (ex.: apenas operador pode editar)
+   7. Riscos iniciais identificados (ex.: baixa adesão, excesso de feedback irrelevante)
+
+3. Perfis de Usuário & Permissões
+   8. Quais perfis serão afetados? (Operador, Comprador PF, Comprador PJ, Outros)
+   9. Para cada perfil, indique ações permitidas (criar, editar, excluir, visualizar)
+
+4. Fluxo de Usuário
+   10. Pontos de entrada na aplicação (menus, abas, botões) e navegação principal
+   11. Passo a passo resumido até a conclusão da ação principal
+   12. Variações de fluxo por tipo de usuário (PF × PJ, mobile × desktop)
+
+5. Interface & UX
+   13. A funcionalidade altera telas existentes? (sim/não) Se sim, quais?
+   14. Precisa de nova tela ou modal? (sim/não)
+   15. Componentes ou campos obrigatórios (inputs, selects, upload de imagem, estrela de rating etc.)
+   16. Mensagens, rótulos ou textos estáticos que devem aparecer (inclua cópia exata se já existir)
+   17. Diferenciação entre Desktop e Mobile (layout, tamanho de ícones, ordenação) 
+
+6. Dados, Validações & Regras de Negócio
+   18. Quais dados o usuário deve fornecer? (liste nome, tipo, obrigatoriedade)
+   19. Validações específicas (ex.: impedir cadastro duplicado de produto ou variedade) 
+   20. Dependências entre campos (ex.: não alterar “Comprador Responsável” após adicionar item) 
+   21. Diferenças de campos por perfil (PF × PJ) 
+
+7. Armazenamento, Relatórios & Exibição de Dados
+   22. Onde as informações serão salvas? (endpoint, tabela, coleção)
+   23. Algum relatório, dashboard ou card deve exibir esses dados? Descreva local e formato.
+   24. Precisamos de histórico de versões ou auditoria? (sim/não)
+
+8. Integrações & APIs
+   25. APIs novas ou já existentes que serão consumidas/expostas
+   26. Necessidade de autenticação ou chave específica?
+   27. Eventos ou webhooks para comunicação entre serviços?
+
+9. Métricas de Produto & Telemetria
+   28. Eventos de analytics a registrar (ex.: clique em botão, quantidade de estrelas) 
+   29. Indicadores de sucesso (ex.: % compradores com lista preenchida) 
+
+10. Critérios de Aceite & Testes
+   30. Lista de critérios de aceite mensuráveis (Gherkin ou checklist)
+   31. Cobertura de testes necessária (unitário, integração, E2E)
+   32. Cenários críticos de regressão (mobile, perfis, duplicidade)
+
+11. Aprovação & Stakeholders
+   33. Nome e função do solicitante
+   34. Responsável pela elaboração / análise técnica
+   35. Quem aprova a entrega final (nome, cargo)
+
+Como usar
+  - Quanto mais completo, menor o retrabalho na etapa de detalhamento técnico.
+  - Adapte, adicione ou remova perguntas conforme a complexidade da feature.
 ``` 
 </details>
 
