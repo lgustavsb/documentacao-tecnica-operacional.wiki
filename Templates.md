@@ -33,7 +33,7 @@
 
 2.1 Questionário Front-End <a id="questionário-front-end"></a>
 <details>
-<summary 🎨 Ver modelo</summary>
+<summary> 🎨 Ver modelo</summary>
 
 ```markdown
 # 🎨 Questionário Front-End
@@ -46,6 +46,11 @@
 ```
 </details>
 
+2.2 Questionário Back-End <a id="questionário-back-end"></a>
+<details>
+<summary> 🛠 Ver modelo</summary>
+
+```markdown
 # 🛠 Questionário Back-End
 
 1. Endpoints novos? Liste-os.
@@ -53,20 +58,36 @@
 3. Requisitos de autenticação/autorização:
 4. Expectativa de throughput / latência:
 5. Migrações de banco ou versionamento?
+```
+</details>
 
+2.3 Questionário QA <a id="questionário-qa"></a>
+<details>
+<summary> 🔍 Ver modelo</summary>
+
+```markdown
 # 🔍 Questionário QA
 
 1. Cenários de teste críticos?
 2. Cobertura mínima (unit, integration, E2E)?
 3. Ferramentas de mock/stub necessárias?
 4. Critérios de regressão impactados?
+```
+</details>
 
+2.4 Questionário Infra / DevOps <a id="questionário-qa"></a>
+<details>
+<summary> ⚙️ Ver modelo</summary>
+
+```markdown
 # ⚙️ Questionário Infra / DevOps
 
 1. Feature flag ou toggle necessário?
 2. Observabilidade (logs, métricas, tracing) configurada?
 3. Estratégia de rollback (blue/green, canary)?
 4. Pipeline CI/CD impactado?
+```
+</details>
 
 ## 3. Prompt Doc Builder
 <details>
