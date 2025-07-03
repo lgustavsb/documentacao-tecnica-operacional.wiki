@@ -1,5 +1,3 @@
-# Proposta de Documento de Especificação Técnica e Operacional
-
 ## 1. Visão Geral
 
 Esta proposta define um **modelo leve e colaborativo** de documentação técnica e operacional, adequado ao ritmo de uma startup. O fluxo privilegia rapidez, clareza e independência entre áreas, mantendo o documento em **GitHub Wikis** como fonte única da verdade.
